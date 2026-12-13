@@ -3,9 +3,7 @@
 💻 Estudante de programação e tecnologia, atualmente construindo minha base no desenvolvimento de software.
 
 ## 🚀 Sobre mim
-📚 Atualmente estudando **HTML**, **CSS** e **JavaScript**. 
-
-🟢 Explorando Node.js, Back-end, APIs, Bancos de dados e Git/GitHub.
+🟢 Explorando Back-end, APIs, Bancos de dados, tokens, embeddings, tool callings e etc.
 
 🚧 Ainda estou construindo minha experiência através de estudos e projetos pessoais.
 
